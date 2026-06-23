@@ -1,0 +1,6 @@
+data/processed/*.parquet filter=lfs diff=lfs merge=lfs -text
+references/*.graphml filter=lfs diff=lfs merge=lfs -text
+references/*.json filter=lfs diff=lfs merge=lfs -text
+references/bengaluru_drive.graphml filter=lfs diff=lfs merge=lfs -text
+cache/bengaluru_drive_graph.graphml filter=lfs diff=lfs merge=lfs -text
+cache/*.json filter=lfs diff=lfs merge=lfs -text

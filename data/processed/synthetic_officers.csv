@@ -1,0 +1,271 @@
+officer_id,name,assigned_station,email,phone,shift,rank
+OFF_ADUGODI_01,Ramesh Kumar,ADUGODI,off_adugodi_01@btp-demo.example,+91-98607037094,day,ASI
+OFF_ADUGODI_02,Suresh Singh,ADUGODI,off_adugodi_02@btp-demo.example,+91-98251477810,day,ASI
+OFF_ADUGODI_03,Mahesh Reddy,ADUGODI,off_adugodi_03@btp-demo.example,+91-98357979917,day,ASI
+OFF_ADUGODI_04,Ganesh Naidu,ADUGODI,off_adugodi_04@btp-demo.example,+91-98196228928,night,HC
+OFF_ADUGODI_05,Venkatesh Rao,ADUGODI,off_adugodi_05@btp-demo.example,+91-98983147162,night,HC
+OFF_ASHOK_NAGAR_01,Ramesh Kumar,ASHOK NAGAR,off_ashok_nagar_01@btp-demo.example,+91-98930317643,day,ASI
+OFF_ASHOK_NAGAR_02,Suresh Singh,ASHOK NAGAR,off_ashok_nagar_02@btp-demo.example,+91-98342338207,day,ASI
+OFF_ASHOK_NAGAR_03,Mahesh Reddy,ASHOK NAGAR,off_ashok_nagar_03@btp-demo.example,+91-98872659662,day,ASI
+OFF_ASHOK_NAGAR_04,Ganesh Naidu,ASHOK NAGAR,off_ashok_nagar_04@btp-demo.example,+91-98702838042,night,HC
+OFF_ASHOK_NAGAR_05,Venkatesh Rao,ASHOK NAGAR,off_ashok_nagar_05@btp-demo.example,+91-98943831852,night,HC
+OFF_BANASHANKARI_01,Ramesh Kumar,BANASHANKARI,off_banashankari_01@btp-demo.example,+91-98321991082,day,ASI
+OFF_BANASHANKARI_02,Suresh Singh,BANASHANKARI,off_banashankari_02@btp-demo.example,+91-98800135501,day,ASI
+OFF_BANASHANKARI_03,Mahesh Reddy,BANASHANKARI,off_banashankari_03@btp-demo.example,+91-98380405220,day,ASI
+OFF_BANASHANKARI_04,Ganesh Naidu,BANASHANKARI,off_banashankari_04@btp-demo.example,+91-98769305512,night,HC
+OFF_BANASHANKARI_05,Venkatesh Rao,BANASHANKARI,off_banashankari_05@btp-demo.example,+91-98159705778,night,HC
+OFF_BANASWADI_01,Ramesh Kumar,BANASWADI,off_banaswadi_01@btp-demo.example,+91-98225181743,day,ASI
+OFF_BANASWADI_02,Suresh Singh,BANASWADI,off_banaswadi_02@btp-demo.example,+91-98403974699,day,ASI
+OFF_BANASWADI_03,Mahesh Reddy,BANASWADI,off_banaswadi_03@btp-demo.example,+91-98514867382,day,ASI
+OFF_BANASWADI_04,Ganesh Naidu,BANASWADI,off_banaswadi_04@btp-demo.example,+91-98899054000,night,HC
+OFF_BANASWADI_05,Venkatesh Rao,BANASWADI,off_banaswadi_05@btp-demo.example,+91-98530974759,night,HC
+OFF_BASAVANAGUDI_01,Ramesh Kumar,BASAVANAGUDI,off_basavanagudi_01@btp-demo.example,+91-98779707471,day,ASI
+OFF_BASAVANAGUDI_02,Suresh Singh,BASAVANAGUDI,off_basavanagudi_02@btp-demo.example,+91-98547057899,day,ASI
+OFF_BASAVANAGUDI_03,Mahesh Reddy,BASAVANAGUDI,off_basavanagudi_03@btp-demo.example,+91-98689295587,day,ASI
+OFF_BASAVANAGUDI_04,Ganesh Naidu,BASAVANAGUDI,off_basavanagudi_04@btp-demo.example,+91-98004386059,night,HC
+OFF_BASAVANAGUDI_05,Venkatesh Rao,BASAVANAGUDI,off_basavanagudi_05@btp-demo.example,+91-98606121740,night,HC
+OFF_BELLANDUR_01,Ramesh Kumar,BELLANDUR,off_bellandur_01@btp-demo.example,+91-98211469236,day,ASI
+OFF_BELLANDUR_02,Suresh Singh,BELLANDUR,off_bellandur_02@btp-demo.example,+91-98843764892,day,ASI
+OFF_BELLANDUR_03,Mahesh Reddy,BELLANDUR,off_bellandur_03@btp-demo.example,+91-98608302524,day,ASI
+OFF_BELLANDUR_04,Ganesh Naidu,BELLANDUR,off_bellandur_04@btp-demo.example,+91-98870673107,night,HC
+OFF_BELLANDUR_05,Venkatesh Rao,BELLANDUR,off_bellandur_05@btp-demo.example,+91-98327652193,night,HC
+OFF_BYATARAYANAPURA_01,Ramesh Kumar,BYATARAYANAPURA,off_byatarayanapura_01@btp-demo.example,+91-98396766508,day,ASI
+OFF_BYATARAYANAPURA_02,Suresh Singh,BYATARAYANAPURA,off_byatarayanapura_02@btp-demo.example,+91-98563692537,day,ASI
+OFF_BYATARAYANAPURA_03,Mahesh Reddy,BYATARAYANAPURA,off_byatarayanapura_03@btp-demo.example,+91-98648569405,day,ASI
+OFF_BYATARAYANAPURA_04,Ganesh Naidu,BYATARAYANAPURA,off_byatarayanapura_04@btp-demo.example,+91-98161101105,night,HC
+OFF_BYATARAYANAPURA_05,Venkatesh Rao,BYATARAYANAPURA,off_byatarayanapura_05@btp-demo.example,+91-98370758273,night,HC
+OFF_CHAMARAJPET_01,Ramesh Kumar,CHAMARAJPET,off_chamarajpet_01@btp-demo.example,+91-98160504468,day,ASI
+OFF_CHAMARAJPET_02,Suresh Singh,CHAMARAJPET,off_chamarajpet_02@btp-demo.example,+91-98883095883,day,ASI
+OFF_CHAMARAJPET_03,Mahesh Reddy,CHAMARAJPET,off_chamarajpet_03@btp-demo.example,+91-98052588177,day,ASI
+OFF_CHAMARAJPET_04,Ganesh Naidu,CHAMARAJPET,off_chamarajpet_04@btp-demo.example,+91-98925583356,night,HC
+OFF_CHAMARAJPET_05,Venkatesh Rao,CHAMARAJPET,off_chamarajpet_05@btp-demo.example,+91-98747496723,night,HC
+OFF_CHIKKABANAVARA_01,Ramesh Kumar,CHIKKABANAVARA,off_chikkabanavara_01@btp-demo.example,+91-98891032435,day,ASI
+OFF_CHIKKABANAVARA_02,Suresh Singh,CHIKKABANAVARA,off_chikkabanavara_02@btp-demo.example,+91-98776535936,day,ASI
+OFF_CHIKKABANAVARA_03,Mahesh Reddy,CHIKKABANAVARA,off_chikkabanavara_03@btp-demo.example,+91-98176742385,day,ASI
+OFF_CHIKKABANAVARA_04,Ganesh Naidu,CHIKKABANAVARA,off_chikkabanavara_04@btp-demo.example,+91-98124015113,night,HC
+OFF_CHIKKABANAVARA_05,Venkatesh Rao,CHIKKABANAVARA,off_chikkabanavara_05@btp-demo.example,+91-98413675632,night,HC
+OFF_CHIKKAJALA_01,Ramesh Kumar,CHIKKAJALA,off_chikkajala_01@btp-demo.example,+91-98136642890,day,ASI
+OFF_CHIKKAJALA_02,Suresh Singh,CHIKKAJALA,off_chikkajala_02@btp-demo.example,+91-98818832072,day,ASI
+OFF_CHIKKAJALA_03,Mahesh Reddy,CHIKKAJALA,off_chikkajala_03@btp-demo.example,+91-98184419122,day,ASI
+OFF_CHIKKAJALA_04,Ganesh Naidu,CHIKKAJALA,off_chikkajala_04@btp-demo.example,+91-98204155782,night,HC
+OFF_CHIKKAJALA_05,Venkatesh Rao,CHIKKAJALA,off_chikkajala_05@btp-demo.example,+91-98448745400,night,HC
+OFF_CITY_MARKET_01,Ramesh Kumar,CITY MARKET,off_city_market_01@btp-demo.example,+91-98110960304,day,ASI
+OFF_CITY_MARKET_02,Suresh Singh,CITY MARKET,off_city_market_02@btp-demo.example,+91-98511557665,day,ASI
+OFF_CITY_MARKET_03,Mahesh Reddy,CITY MARKET,off_city_market_03@btp-demo.example,+91-98118356418,day,ASI
+OFF_CITY_MARKET_04,Ganesh Naidu,CITY MARKET,off_city_market_04@btp-demo.example,+91-98237873535,night,HC
+OFF_CITY_MARKET_05,Venkatesh Rao,CITY MARKET,off_city_market_05@btp-demo.example,+91-98545879925,night,HC
+OFF_CUBBON_PARK_01,Ramesh Kumar,CUBBON PARK,off_cubbon_park_01@btp-demo.example,+91-98512116388,day,ASI
+OFF_CUBBON_PARK_02,Suresh Singh,CUBBON PARK,off_cubbon_park_02@btp-demo.example,+91-98170306666,day,ASI
+OFF_CUBBON_PARK_03,Mahesh Reddy,CUBBON PARK,off_cubbon_park_03@btp-demo.example,+91-98812597713,day,ASI
+OFF_CUBBON_PARK_04,Ganesh Naidu,CUBBON PARK,off_cubbon_park_04@btp-demo.example,+91-98456545584,night,HC
+OFF_CUBBON_PARK_05,Venkatesh Rao,CUBBON PARK,off_cubbon_park_05@btp-demo.example,+91-98539831774,night,HC
+OFF_DEVANAHALLI_AIRPORT_01,Ramesh Kumar,DEVANAHALLI AIRPORT,off_devanahalli_airport_01@btp-demo.example,+91-98861356317,day,ASI
+OFF_DEVANAHALLI_AIRPORT_02,Suresh Singh,DEVANAHALLI AIRPORT,off_devanahalli_airport_02@btp-demo.example,+91-98821580185,day,ASI
+OFF_DEVANAHALLI_AIRPORT_03,Mahesh Reddy,DEVANAHALLI AIRPORT,off_devanahalli_airport_03@btp-demo.example,+91-98704052381,day,ASI
+OFF_DEVANAHALLI_AIRPORT_04,Ganesh Naidu,DEVANAHALLI AIRPORT,off_devanahalli_airport_04@btp-demo.example,+91-98691205767,night,HC
+OFF_DEVANAHALLI_AIRPORT_05,Venkatesh Rao,DEVANAHALLI AIRPORT,off_devanahalli_airport_05@btp-demo.example,+91-98762916499,night,HC
+OFF_ELECTRONIC_CITY_01,Ramesh Kumar,ELECTRONIC CITY,off_electronic_city_01@btp-demo.example,+91-98824717075,day,ASI
+OFF_ELECTRONIC_CITY_02,Suresh Singh,ELECTRONIC CITY,off_electronic_city_02@btp-demo.example,+91-98274665258,day,ASI
+OFF_ELECTRONIC_CITY_03,Mahesh Reddy,ELECTRONIC CITY,off_electronic_city_03@btp-demo.example,+91-98489628570,day,ASI
+OFF_ELECTRONIC_CITY_04,Ganesh Naidu,ELECTRONIC CITY,off_electronic_city_04@btp-demo.example,+91-98559673439,night,HC
+OFF_ELECTRONIC_CITY_05,Venkatesh Rao,ELECTRONIC CITY,off_electronic_city_05@btp-demo.example,+91-98462966267,night,HC
+OFF_HAL_OLD_AIRPORT_01,Ramesh Kumar,HAL OLD AIRPORT,off_hal_old_airport_01@btp-demo.example,+91-98482197675,day,ASI
+OFF_HAL_OLD_AIRPORT_02,Suresh Singh,HAL OLD AIRPORT,off_hal_old_airport_02@btp-demo.example,+91-98159078576,day,ASI
+OFF_HAL_OLD_AIRPORT_03,Mahesh Reddy,HAL OLD AIRPORT,off_hal_old_airport_03@btp-demo.example,+91-98764758464,day,ASI
+OFF_HAL_OLD_AIRPORT_04,Ganesh Naidu,HAL OLD AIRPORT,off_hal_old_airport_04@btp-demo.example,+91-98420675441,night,HC
+OFF_HAL_OLD_AIRPORT_05,Venkatesh Rao,HAL OLD AIRPORT,off_hal_old_airport_05@btp-demo.example,+91-98752410443,night,HC
+OFF_HALASUR_01,Ramesh Kumar,HALASUR,off_halasur_01@btp-demo.example,+91-98337152531,day,ASI
+OFF_HALASUR_02,Suresh Singh,HALASUR,off_halasur_02@btp-demo.example,+91-98420800446,day,ASI
+OFF_HALASUR_03,Mahesh Reddy,HALASUR,off_halasur_03@btp-demo.example,+91-98944198817,day,ASI
+OFF_HALASUR_04,Ganesh Naidu,HALASUR,off_halasur_04@btp-demo.example,+91-98389066415,night,HC
+OFF_HALASUR_05,Venkatesh Rao,HALASUR,off_halasur_05@btp-demo.example,+91-98112917991,night,HC
+OFF_HALASURU_GATE_01,Ramesh Kumar,HALASURU GATE,off_halasuru_gate_01@btp-demo.example,+91-98501806264,day,ASI
+OFF_HALASURU_GATE_02,Suresh Singh,HALASURU GATE,off_halasuru_gate_02@btp-demo.example,+91-98949808012,day,ASI
+OFF_HALASURU_GATE_03,Mahesh Reddy,HALASURU GATE,off_halasuru_gate_03@btp-demo.example,+91-98640552350,day,ASI
+OFF_HALASURU_GATE_04,Ganesh Naidu,HALASURU GATE,off_halasuru_gate_04@btp-demo.example,+91-98640033752,night,HC
+OFF_HALASURU_GATE_05,Venkatesh Rao,HALASURU GATE,off_halasuru_gate_05@btp-demo.example,+91-98679919968,night,HC
+OFF_HEBBALA_01,Ramesh Kumar,HEBBALA,off_hebbala_01@btp-demo.example,+91-98047257658,day,ASI
+OFF_HEBBALA_02,Suresh Singh,HEBBALA,off_hebbala_02@btp-demo.example,+91-98794398359,day,ASI
+OFF_HEBBALA_03,Mahesh Reddy,HEBBALA,off_hebbala_03@btp-demo.example,+91-98524788495,day,ASI
+OFF_HEBBALA_04,Ganesh Naidu,HEBBALA,off_hebbala_04@btp-demo.example,+91-98916817179,night,HC
+OFF_HEBBALA_05,Venkatesh Rao,HEBBALA,off_hebbala_05@btp-demo.example,+91-98900529407,night,HC
+OFF_HENNURU_01,Ramesh Kumar,HENNURU,off_hennuru_01@btp-demo.example,+91-98252836260,day,ASI
+OFF_HENNURU_02,Suresh Singh,HENNURU,off_hennuru_02@btp-demo.example,+91-98973201186,day,ASI
+OFF_HENNURU_03,Mahesh Reddy,HENNURU,off_hennuru_03@btp-demo.example,+91-98076894939,day,ASI
+OFF_HENNURU_04,Ganesh Naidu,HENNURU,off_hennuru_04@btp-demo.example,+91-98067366522,night,HC
+OFF_HENNURU_05,Venkatesh Rao,HENNURU,off_hennuru_05@btp-demo.example,+91-98623111605,night,HC
+OFF_HIGH_GROUND_01,Ramesh Kumar,HIGH GROUND,off_high_ground_01@btp-demo.example,+91-98453050109,day,ASI
+OFF_HIGH_GROUND_02,Suresh Singh,HIGH GROUND,off_high_ground_02@btp-demo.example,+91-98884561805,day,ASI
+OFF_HIGH_GROUND_03,Mahesh Reddy,HIGH GROUND,off_high_ground_03@btp-demo.example,+91-98182979125,day,ASI
+OFF_HIGH_GROUND_04,Ganesh Naidu,HIGH GROUND,off_high_ground_04@btp-demo.example,+91-98297947502,night,HC
+OFF_HIGH_GROUND_05,Venkatesh Rao,HIGH GROUND,off_high_ground_05@btp-demo.example,+91-98358063595,night,HC
+OFF_HSR_LAYOUT_01,Ramesh Kumar,HSR LAYOUT,off_hsr_layout_01@btp-demo.example,+91-98468456080,day,ASI
+OFF_HSR_LAYOUT_02,Suresh Singh,HSR LAYOUT,off_hsr_layout_02@btp-demo.example,+91-98033638445,day,ASI
+OFF_HSR_LAYOUT_03,Mahesh Reddy,HSR LAYOUT,off_hsr_layout_03@btp-demo.example,+91-98384002062,day,ASI
+OFF_HSR_LAYOUT_04,Ganesh Naidu,HSR LAYOUT,off_hsr_layout_04@btp-demo.example,+91-98556255815,night,HC
+OFF_HSR_LAYOUT_05,Venkatesh Rao,HSR LAYOUT,off_hsr_layout_05@btp-demo.example,+91-98443338515,night,HC
+OFF_HULIMAVU_01,Ramesh Kumar,HULIMAVU,off_hulimavu_01@btp-demo.example,+91-98954514708,day,ASI
+OFF_HULIMAVU_02,Suresh Singh,HULIMAVU,off_hulimavu_02@btp-demo.example,+91-98194410212,day,ASI
+OFF_HULIMAVU_03,Mahesh Reddy,HULIMAVU,off_hulimavu_03@btp-demo.example,+91-98664713697,day,ASI
+OFF_HULIMAVU_04,Ganesh Naidu,HULIMAVU,off_hulimavu_04@btp-demo.example,+91-98963448081,night,HC
+OFF_HULIMAVU_05,Venkatesh Rao,HULIMAVU,off_hulimavu_05@btp-demo.example,+91-98604446976,night,HC
+OFF_J.P._NAGAR_01,Ramesh Kumar,J.P. NAGAR,off_j.p._nagar_01@btp-demo.example,+91-98311686555,day,ASI
+OFF_J.P._NAGAR_02,Suresh Singh,J.P. NAGAR,off_j.p._nagar_02@btp-demo.example,+91-98889583394,day,ASI
+OFF_J.P._NAGAR_03,Mahesh Reddy,J.P. NAGAR,off_j.p._nagar_03@btp-demo.example,+91-98252745372,day,ASI
+OFF_J.P._NAGAR_04,Ganesh Naidu,J.P. NAGAR,off_j.p._nagar_04@btp-demo.example,+91-98747780446,night,HC
+OFF_J.P._NAGAR_05,Venkatesh Rao,J.P. NAGAR,off_j.p._nagar_05@btp-demo.example,+91-98843565691,night,HC
+OFF_JALAHALLI_01,Ramesh Kumar,JALAHALLI,off_jalahalli_01@btp-demo.example,+91-98066976511,day,ASI
+OFF_JALAHALLI_02,Suresh Singh,JALAHALLI,off_jalahalli_02@btp-demo.example,+91-98350555610,day,ASI
+OFF_JALAHALLI_03,Mahesh Reddy,JALAHALLI,off_jalahalli_03@btp-demo.example,+91-98827788580,day,ASI
+OFF_JALAHALLI_04,Ganesh Naidu,JALAHALLI,off_jalahalli_04@btp-demo.example,+91-98801207982,night,HC
+OFF_JALAHALLI_05,Venkatesh Rao,JALAHALLI,off_jalahalli_05@btp-demo.example,+91-98948905837,night,HC
+OFF_JAYANAGARA_01,Ramesh Kumar,JAYANAGARA,off_jayanagara_01@btp-demo.example,+91-98942539977,day,ASI
+OFF_JAYANAGARA_02,Suresh Singh,JAYANAGARA,off_jayanagara_02@btp-demo.example,+91-98692233454,day,ASI
+OFF_JAYANAGARA_03,Mahesh Reddy,JAYANAGARA,off_jayanagara_03@btp-demo.example,+91-98582632022,day,ASI
+OFF_JAYANAGARA_04,Ganesh Naidu,JAYANAGARA,off_jayanagara_04@btp-demo.example,+91-98482105322,night,HC
+OFF_JAYANAGARA_05,Venkatesh Rao,JAYANAGARA,off_jayanagara_05@btp-demo.example,+91-98262823775,night,HC
+OFF_JEEVANBHEEMANAGAR_01,Ramesh Kumar,JEEVANBHEEMANAGAR,off_jeevanbheemanagar_01@btp-demo.example,+91-98239641865,day,ASI
+OFF_JEEVANBHEEMANAGAR_02,Suresh Singh,JEEVANBHEEMANAGAR,off_jeevanbheemanagar_02@btp-demo.example,+91-98612457169,day,ASI
+OFF_JEEVANBHEEMANAGAR_03,Mahesh Reddy,JEEVANBHEEMANAGAR,off_jeevanbheemanagar_03@btp-demo.example,+91-98821863260,day,ASI
+OFF_JEEVANBHEEMANAGAR_04,Ganesh Naidu,JEEVANBHEEMANAGAR,off_jeevanbheemanagar_04@btp-demo.example,+91-98540667776,night,HC
+OFF_JEEVANBHEEMANAGAR_05,Venkatesh Rao,JEEVANBHEEMANAGAR,off_jeevanbheemanagar_05@btp-demo.example,+91-98995939252,night,HC
+OFF_JNANABHARATHI_01,Ramesh Kumar,JNANABHARATHI,off_jnanabharathi_01@btp-demo.example,+91-98643510436,day,ASI
+OFF_JNANABHARATHI_02,Suresh Singh,JNANABHARATHI,off_jnanabharathi_02@btp-demo.example,+91-98967605648,day,ASI
+OFF_JNANABHARATHI_03,Mahesh Reddy,JNANABHARATHI,off_jnanabharathi_03@btp-demo.example,+91-98474924935,day,ASI
+OFF_JNANABHARATHI_04,Ganesh Naidu,JNANABHARATHI,off_jnanabharathi_04@btp-demo.example,+91-98832548475,night,HC
+OFF_JNANABHARATHI_05,Venkatesh Rao,JNANABHARATHI,off_jnanabharathi_05@btp-demo.example,+91-98039296136,night,HC
+OFF_K.G._HALLI_01,Ramesh Kumar,K.G. HALLI,off_k.g._halli_01@btp-demo.example,+91-98870421204,day,ASI
+OFF_K.G._HALLI_02,Suresh Singh,K.G. HALLI,off_k.g._halli_02@btp-demo.example,+91-98378026392,day,ASI
+OFF_K.G._HALLI_03,Mahesh Reddy,K.G. HALLI,off_k.g._halli_03@btp-demo.example,+91-98354207759,day,ASI
+OFF_K.G._HALLI_04,Ganesh Naidu,K.G. HALLI,off_k.g._halli_04@btp-demo.example,+91-98987582510,night,HC
+OFF_K.G._HALLI_05,Venkatesh Rao,K.G. HALLI,off_k.g._halli_05@btp-demo.example,+91-98038875037,night,HC
+OFF_K.R._PURA_01,Ramesh Kumar,K.R. PURA,off_k.r._pura_01@btp-demo.example,+91-98006125914,day,ASI
+OFF_K.R._PURA_02,Suresh Singh,K.R. PURA,off_k.r._pura_02@btp-demo.example,+91-98888559186,day,ASI
+OFF_K.R._PURA_03,Mahesh Reddy,K.R. PURA,off_k.r._pura_03@btp-demo.example,+91-98193384272,day,ASI
+OFF_K.R._PURA_04,Ganesh Naidu,K.R. PURA,off_k.r._pura_04@btp-demo.example,+91-98213379311,night,HC
+OFF_K.R._PURA_05,Venkatesh Rao,K.R. PURA,off_k.r._pura_05@btp-demo.example,+91-98077642611,night,HC
+OFF_K.S._LAYOUT_01,Ramesh Kumar,K.S. LAYOUT,off_k.s._layout_01@btp-demo.example,+91-98771613250,day,ASI
+OFF_K.S._LAYOUT_02,Suresh Singh,K.S. LAYOUT,off_k.s._layout_02@btp-demo.example,+91-98895632395,day,ASI
+OFF_K.S._LAYOUT_03,Mahesh Reddy,K.S. LAYOUT,off_k.s._layout_03@btp-demo.example,+91-98851505252,day,ASI
+OFF_K.S._LAYOUT_04,Ganesh Naidu,K.S. LAYOUT,off_k.s._layout_04@btp-demo.example,+91-98432465314,night,HC
+OFF_K.S._LAYOUT_05,Venkatesh Rao,K.S. LAYOUT,off_k.s._layout_05@btp-demo.example,+91-98271636837,night,HC
+OFF_KAMAKSHIPALYA_01,Ramesh Kumar,KAMAKSHIPALYA,off_kamakshipalya_01@btp-demo.example,+91-98597483037,day,ASI
+OFF_KAMAKSHIPALYA_02,Suresh Singh,KAMAKSHIPALYA,off_kamakshipalya_02@btp-demo.example,+91-98182495205,day,ASI
+OFF_KAMAKSHIPALYA_03,Mahesh Reddy,KAMAKSHIPALYA,off_kamakshipalya_03@btp-demo.example,+91-98786130265,day,ASI
+OFF_KAMAKSHIPALYA_04,Ganesh Naidu,KAMAKSHIPALYA,off_kamakshipalya_04@btp-demo.example,+91-98702441050,night,HC
+OFF_KAMAKSHIPALYA_05,Venkatesh Rao,KAMAKSHIPALYA,off_kamakshipalya_05@btp-demo.example,+91-98390294515,night,HC
+OFF_KENGERI_01,Ramesh Kumar,KENGERI,off_kengeri_01@btp-demo.example,+91-98494813779,day,ASI
+OFF_KENGERI_02,Suresh Singh,KENGERI,off_kengeri_02@btp-demo.example,+91-98623184421,day,ASI
+OFF_KENGERI_03,Mahesh Reddy,KENGERI,off_kengeri_03@btp-demo.example,+91-98192860358,day,ASI
+OFF_KENGERI_04,Ganesh Naidu,KENGERI,off_kengeri_04@btp-demo.example,+91-98367009177,night,HC
+OFF_KENGERI_05,Venkatesh Rao,KENGERI,off_kengeri_05@btp-demo.example,+91-98232191111,night,HC
+OFF_KODIGEHALLI_01,Ramesh Kumar,KODIGEHALLI,off_kodigehalli_01@btp-demo.example,+91-98016135199,day,ASI
+OFF_KODIGEHALLI_02,Suresh Singh,KODIGEHALLI,off_kodigehalli_02@btp-demo.example,+91-98828625011,day,ASI
+OFF_KODIGEHALLI_03,Mahesh Reddy,KODIGEHALLI,off_kodigehalli_03@btp-demo.example,+91-98184892842,day,ASI
+OFF_KODIGEHALLI_04,Ganesh Naidu,KODIGEHALLI,off_kodigehalli_04@btp-demo.example,+91-98043754563,night,HC
+OFF_KODIGEHALLI_05,Venkatesh Rao,KODIGEHALLI,off_kodigehalli_05@btp-demo.example,+91-98023569236,night,HC
+OFF_MADIWALA_01,Ramesh Kumar,MADIWALA,off_madiwala_01@btp-demo.example,+91-98774131286,day,ASI
+OFF_MADIWALA_02,Suresh Singh,MADIWALA,off_madiwala_02@btp-demo.example,+91-98489821087,day,ASI
+OFF_MADIWALA_03,Mahesh Reddy,MADIWALA,off_madiwala_03@btp-demo.example,+91-98983528979,day,ASI
+OFF_MADIWALA_04,Ganesh Naidu,MADIWALA,off_madiwala_04@btp-demo.example,+91-98633576047,night,HC
+OFF_MADIWALA_05,Venkatesh Rao,MADIWALA,off_madiwala_05@btp-demo.example,+91-98004051833,night,HC
+OFF_MAGADI_ROAD_01,Ramesh Kumar,MAGADI ROAD,off_magadi_road_01@btp-demo.example,+91-98935737840,day,ASI
+OFF_MAGADI_ROAD_02,Suresh Singh,MAGADI ROAD,off_magadi_road_02@btp-demo.example,+91-98105253035,day,ASI
+OFF_MAGADI_ROAD_03,Mahesh Reddy,MAGADI ROAD,off_magadi_road_03@btp-demo.example,+91-98929467356,day,ASI
+OFF_MAGADI_ROAD_04,Ganesh Naidu,MAGADI ROAD,off_magadi_road_04@btp-demo.example,+91-98090351812,night,HC
+OFF_MAGADI_ROAD_05,Venkatesh Rao,MAGADI ROAD,off_magadi_road_05@btp-demo.example,+91-98355738452,night,HC
+OFF_MAHADEVAPURA_01,Ramesh Kumar,MAHADEVAPURA,off_mahadevapura_01@btp-demo.example,+91-98951128637,day,ASI
+OFF_MAHADEVAPURA_02,Suresh Singh,MAHADEVAPURA,off_mahadevapura_02@btp-demo.example,+91-98138154860,day,ASI
+OFF_MAHADEVAPURA_03,Mahesh Reddy,MAHADEVAPURA,off_mahadevapura_03@btp-demo.example,+91-98378763743,day,ASI
+OFF_MAHADEVAPURA_04,Ganesh Naidu,MAHADEVAPURA,off_mahadevapura_04@btp-demo.example,+91-98717447191,night,HC
+OFF_MAHADEVAPURA_05,Venkatesh Rao,MAHADEVAPURA,off_mahadevapura_05@btp-demo.example,+91-98274576035,night,HC
+OFF_MALLESHWARAM_01,Ramesh Kumar,MALLESHWARAM,off_malleshwaram_01@btp-demo.example,+91-98862917625,day,ASI
+OFF_MALLESHWARAM_02,Suresh Singh,MALLESHWARAM,off_malleshwaram_02@btp-demo.example,+91-98619922603,day,ASI
+OFF_MALLESHWARAM_03,Mahesh Reddy,MALLESHWARAM,off_malleshwaram_03@btp-demo.example,+91-98956006321,day,ASI
+OFF_MALLESHWARAM_04,Ganesh Naidu,MALLESHWARAM,off_malleshwaram_04@btp-demo.example,+91-98380325276,night,HC
+OFF_MALLESHWARAM_05,Venkatesh Rao,MALLESHWARAM,off_malleshwaram_05@btp-demo.example,+91-98825189739,night,HC
+OFF_MICO_LAYOUT_01,Ramesh Kumar,MICO LAYOUT,off_mico_layout_01@btp-demo.example,+91-98166439224,day,ASI
+OFF_MICO_LAYOUT_02,Suresh Singh,MICO LAYOUT,off_mico_layout_02@btp-demo.example,+91-98887333291,day,ASI
+OFF_MICO_LAYOUT_03,Mahesh Reddy,MICO LAYOUT,off_mico_layout_03@btp-demo.example,+91-98719177408,day,ASI
+OFF_MICO_LAYOUT_04,Ganesh Naidu,MICO LAYOUT,off_mico_layout_04@btp-demo.example,+91-98940235040,night,HC
+OFF_MICO_LAYOUT_05,Venkatesh Rao,MICO LAYOUT,off_mico_layout_05@btp-demo.example,+91-98875243297,night,HC
+OFF_NO_POLICE_STATION_01,Ramesh Kumar,NO POLICE STATION,off_no_police_station_01@btp-demo.example,+91-98623796262,day,ASI
+OFF_NO_POLICE_STATION_02,Suresh Singh,NO POLICE STATION,off_no_police_station_02@btp-demo.example,+91-98251193285,day,ASI
+OFF_NO_POLICE_STATION_03,Mahesh Reddy,NO POLICE STATION,off_no_police_station_03@btp-demo.example,+91-98716055870,day,ASI
+OFF_NO_POLICE_STATION_04,Ganesh Naidu,NO POLICE STATION,off_no_police_station_04@btp-demo.example,+91-98653782924,night,HC
+OFF_NO_POLICE_STATION_05,Venkatesh Rao,NO POLICE STATION,off_no_police_station_05@btp-demo.example,+91-98567374247,night,HC
+OFF_PEENYA_01,Ramesh Kumar,PEENYA,off_peenya_01@btp-demo.example,+91-98900442367,day,ASI
+OFF_PEENYA_02,Suresh Singh,PEENYA,off_peenya_02@btp-demo.example,+91-98431601907,day,ASI
+OFF_PEENYA_03,Mahesh Reddy,PEENYA,off_peenya_03@btp-demo.example,+91-98507921719,day,ASI
+OFF_PEENYA_04,Ganesh Naidu,PEENYA,off_peenya_04@btp-demo.example,+91-98268323631,night,HC
+OFF_PEENYA_05,Venkatesh Rao,PEENYA,off_peenya_05@btp-demo.example,+91-98612169254,night,HC
+OFF_PULIKESHINAGAR(F.TOWN)_01,Ramesh Kumar,PULIKESHINAGAR(F.TOWN),off_pulikeshinagar(f.town)_01@btp-demo.example,+91-98338422994,day,ASI
+OFF_PULIKESHINAGAR(F.TOWN)_02,Suresh Singh,PULIKESHINAGAR(F.TOWN),off_pulikeshinagar(f.town)_02@btp-demo.example,+91-98254491483,day,ASI
+OFF_PULIKESHINAGAR(F.TOWN)_03,Mahesh Reddy,PULIKESHINAGAR(F.TOWN),off_pulikeshinagar(f.town)_03@btp-demo.example,+91-98449144674,day,ASI
+OFF_PULIKESHINAGAR(F.TOWN)_04,Ganesh Naidu,PULIKESHINAGAR(F.TOWN),off_pulikeshinagar(f.town)_04@btp-demo.example,+91-98358642723,night,HC
+OFF_PULIKESHINAGAR(F.TOWN)_05,Venkatesh Rao,PULIKESHINAGAR(F.TOWN),off_pulikeshinagar(f.town)_05@btp-demo.example,+91-98401204191,night,HC
+OFF_R.T._NAGAR_01,Ramesh Kumar,R.T. NAGAR,off_r.t._nagar_01@btp-demo.example,+91-98334899108,day,ASI
+OFF_R.T._NAGAR_02,Suresh Singh,R.T. NAGAR,off_r.t._nagar_02@btp-demo.example,+91-98706467228,day,ASI
+OFF_R.T._NAGAR_03,Mahesh Reddy,R.T. NAGAR,off_r.t._nagar_03@btp-demo.example,+91-98387303219,day,ASI
+OFF_R.T._NAGAR_04,Ganesh Naidu,R.T. NAGAR,off_r.t._nagar_04@btp-demo.example,+91-98231260092,night,HC
+OFF_R.T._NAGAR_05,Venkatesh Rao,R.T. NAGAR,off_r.t._nagar_05@btp-demo.example,+91-98832142075,night,HC
+OFF_RAJAJINAGAR_01,Ramesh Kumar,RAJAJINAGAR,off_rajajinagar_01@btp-demo.example,+91-98314566566,day,ASI
+OFF_RAJAJINAGAR_02,Suresh Singh,RAJAJINAGAR,off_rajajinagar_02@btp-demo.example,+91-98730363543,day,ASI
+OFF_RAJAJINAGAR_03,Mahesh Reddy,RAJAJINAGAR,off_rajajinagar_03@btp-demo.example,+91-98526123965,day,ASI
+OFF_RAJAJINAGAR_04,Ganesh Naidu,RAJAJINAGAR,off_rajajinagar_04@btp-demo.example,+91-98768975720,night,HC
+OFF_RAJAJINAGAR_05,Venkatesh Rao,RAJAJINAGAR,off_rajajinagar_05@btp-demo.example,+91-98650715103,night,HC
+OFF_SADASHIVANAGAR_01,Ramesh Kumar,SADASHIVANAGAR,off_sadashivanagar_01@btp-demo.example,+91-98580323104,day,ASI
+OFF_SADASHIVANAGAR_02,Suresh Singh,SADASHIVANAGAR,off_sadashivanagar_02@btp-demo.example,+91-98569715258,day,ASI
+OFF_SADASHIVANAGAR_03,Mahesh Reddy,SADASHIVANAGAR,off_sadashivanagar_03@btp-demo.example,+91-98736780042,day,ASI
+OFF_SADASHIVANAGAR_04,Ganesh Naidu,SADASHIVANAGAR,off_sadashivanagar_04@btp-demo.example,+91-98330652502,night,HC
+OFF_SADASHIVANAGAR_05,Venkatesh Rao,SADASHIVANAGAR,off_sadashivanagar_05@btp-demo.example,+91-98878375899,night,HC
+OFF_SHESHADRIPURAM_01,Ramesh Kumar,SHESHADRIPURAM,off_sheshadripuram_01@btp-demo.example,+91-98978261632,day,ASI
+OFF_SHESHADRIPURAM_02,Suresh Singh,SHESHADRIPURAM,off_sheshadripuram_02@btp-demo.example,+91-98879709734,day,ASI
+OFF_SHESHADRIPURAM_03,Mahesh Reddy,SHESHADRIPURAM,off_sheshadripuram_03@btp-demo.example,+91-98586514360,day,ASI
+OFF_SHESHADRIPURAM_04,Ganesh Naidu,SHESHADRIPURAM,off_sheshadripuram_04@btp-demo.example,+91-98630725234,night,HC
+OFF_SHESHADRIPURAM_05,Venkatesh Rao,SHESHADRIPURAM,off_sheshadripuram_05@btp-demo.example,+91-98500919976,night,HC
+OFF_SHIVAJINAGAR_01,Ramesh Kumar,SHIVAJINAGAR,off_shivajinagar_01@btp-demo.example,+91-98620053422,day,ASI
+OFF_SHIVAJINAGAR_02,Suresh Singh,SHIVAJINAGAR,off_shivajinagar_02@btp-demo.example,+91-98853139678,day,ASI
+OFF_SHIVAJINAGAR_03,Mahesh Reddy,SHIVAJINAGAR,off_shivajinagar_03@btp-demo.example,+91-98597114936,day,ASI
+OFF_SHIVAJINAGAR_04,Ganesh Naidu,SHIVAJINAGAR,off_shivajinagar_04@btp-demo.example,+91-98243993481,night,HC
+OFF_SHIVAJINAGAR_05,Venkatesh Rao,SHIVAJINAGAR,off_shivajinagar_05@btp-demo.example,+91-98322608697,night,HC
+OFF_THALAGATTAPURA_01,Ramesh Kumar,THALAGATTAPURA,off_thalagattapura_01@btp-demo.example,+91-98196017763,day,ASI
+OFF_THALAGATTAPURA_02,Suresh Singh,THALAGATTAPURA,off_thalagattapura_02@btp-demo.example,+91-98913032518,day,ASI
+OFF_THALAGATTAPURA_03,Mahesh Reddy,THALAGATTAPURA,off_thalagattapura_03@btp-demo.example,+91-98598949625,day,ASI
+OFF_THALAGATTAPURA_04,Ganesh Naidu,THALAGATTAPURA,off_thalagattapura_04@btp-demo.example,+91-98615370509,night,HC
+OFF_THALAGATTAPURA_05,Venkatesh Rao,THALAGATTAPURA,off_thalagattapura_05@btp-demo.example,+91-98670489578,night,HC
+OFF_UPPARPET_01,Ramesh Kumar,UPPARPET,off_upparpet_01@btp-demo.example,+91-98637186752,day,ASI
+OFF_UPPARPET_02,Suresh Singh,UPPARPET,off_upparpet_02@btp-demo.example,+91-98991029909,day,ASI
+OFF_UPPARPET_03,Mahesh Reddy,UPPARPET,off_upparpet_03@btp-demo.example,+91-98787729094,day,ASI
+OFF_UPPARPET_04,Ganesh Naidu,UPPARPET,off_upparpet_04@btp-demo.example,+91-98738627080,night,HC
+OFF_UPPARPET_05,Venkatesh Rao,UPPARPET,off_upparpet_05@btp-demo.example,+91-98150367262,night,HC
+OFF_V.V.PURAM_(C.PET)_01,Ramesh Kumar,V.V.PURAM (C.PET),off_v.v.puram_(c.pet)_01@btp-demo.example,+91-98528547881,day,ASI
+OFF_V.V.PURAM_(C.PET)_02,Suresh Singh,V.V.PURAM (C.PET),off_v.v.puram_(c.pet)_02@btp-demo.example,+91-98231916662,day,ASI
+OFF_V.V.PURAM_(C.PET)_03,Mahesh Reddy,V.V.PURAM (C.PET),off_v.v.puram_(c.pet)_03@btp-demo.example,+91-98301251037,day,ASI
+OFF_V.V.PURAM_(C.PET)_04,Ganesh Naidu,V.V.PURAM (C.PET),off_v.v.puram_(c.pet)_04@btp-demo.example,+91-98321660859,night,HC
+OFF_V.V.PURAM_(C.PET)_05,Venkatesh Rao,V.V.PURAM (C.PET),off_v.v.puram_(c.pet)_05@btp-demo.example,+91-98671891506,night,HC
+OFF_VIJAYANAGARA_01,Ramesh Kumar,VIJAYANAGARA,off_vijayanagara_01@btp-demo.example,+91-98556217397,day,ASI
+OFF_VIJAYANAGARA_02,Suresh Singh,VIJAYANAGARA,off_vijayanagara_02@btp-demo.example,+91-98324500411,day,ASI
+OFF_VIJAYANAGARA_03,Mahesh Reddy,VIJAYANAGARA,off_vijayanagara_03@btp-demo.example,+91-98807370126,day,ASI
+OFF_VIJAYANAGARA_04,Ganesh Naidu,VIJAYANAGARA,off_vijayanagara_04@btp-demo.example,+91-98738718747,night,HC
+OFF_VIJAYANAGARA_05,Venkatesh Rao,VIJAYANAGARA,off_vijayanagara_05@btp-demo.example,+91-98847172348,night,HC
+OFF_WHITEFIELD_01,Ramesh Kumar,WHITEFIELD,off_whitefield_01@btp-demo.example,+91-98400252146,day,ASI
+OFF_WHITEFIELD_02,Suresh Singh,WHITEFIELD,off_whitefield_02@btp-demo.example,+91-98671540654,day,ASI
+OFF_WHITEFIELD_03,Mahesh Reddy,WHITEFIELD,off_whitefield_03@btp-demo.example,+91-98216164119,day,ASI
+OFF_WHITEFIELD_04,Ganesh Naidu,WHITEFIELD,off_whitefield_04@btp-demo.example,+91-98632617752,night,HC
+OFF_WHITEFIELD_05,Venkatesh Rao,WHITEFIELD,off_whitefield_05@btp-demo.example,+91-98061426956,night,HC
+OFF_WILSON_GARDEN_01,Ramesh Kumar,WILSON GARDEN,off_wilson_garden_01@btp-demo.example,+91-98537388730,day,ASI
+OFF_WILSON_GARDEN_02,Suresh Singh,WILSON GARDEN,off_wilson_garden_02@btp-demo.example,+91-98712785166,day,ASI
+OFF_WILSON_GARDEN_03,Mahesh Reddy,WILSON GARDEN,off_wilson_garden_03@btp-demo.example,+91-98960287098,day,ASI
+OFF_WILSON_GARDEN_04,Ganesh Naidu,WILSON GARDEN,off_wilson_garden_04@btp-demo.example,+91-98578509354,night,HC
+OFF_WILSON_GARDEN_05,Venkatesh Rao,WILSON GARDEN,off_wilson_garden_05@btp-demo.example,+91-98405004278,night,HC
+OFF_YELAHANKA_01,Ramesh Kumar,YELAHANKA,off_yelahanka_01@btp-demo.example,+91-98194985828,day,ASI
+OFF_YELAHANKA_02,Suresh Singh,YELAHANKA,off_yelahanka_02@btp-demo.example,+91-98946764390,day,ASI
+OFF_YELAHANKA_03,Mahesh Reddy,YELAHANKA,off_yelahanka_03@btp-demo.example,+91-98968695476,day,ASI
+OFF_YELAHANKA_04,Ganesh Naidu,YELAHANKA,off_yelahanka_04@btp-demo.example,+91-98435908709,night,HC
+OFF_YELAHANKA_05,Venkatesh Rao,YELAHANKA,off_yelahanka_05@btp-demo.example,+91-98382024990,night,HC
+OFF_YESHWANTHPURA_01,Ramesh Kumar,YESHWANTHPURA,off_yeshwanthpura_01@btp-demo.example,+91-98071156949,day,ASI
+OFF_YESHWANTHPURA_02,Suresh Singh,YESHWANTHPURA,off_yeshwanthpura_02@btp-demo.example,+91-98025141555,day,ASI
+OFF_YESHWANTHPURA_03,Mahesh Reddy,YESHWANTHPURA,off_yeshwanthpura_03@btp-demo.example,+91-98529290831,day,ASI
+OFF_YESHWANTHPURA_04,Ganesh Naidu,YESHWANTHPURA,off_yeshwanthpura_04@btp-demo.example,+91-98574723267,night,HC
+OFF_YESHWANTHPURA_05,Venkatesh Rao,YESHWANTHPURA,off_yeshwanthpura_05@btp-demo.example,+91-98461423886,night,HC
